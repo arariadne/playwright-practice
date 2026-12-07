@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task practice app</title>
+  <style>body{font-family:system-ui;max-width:420px;margin:40px auto;padding:0 16px}input,button{font-size:16px;padding:8px;margin:4px 0}[role=alert]{color:#b00020}</style>
+</head>
+<body>
+  <p id="message" role="alert" hidden></p>
+
+  <form id="login" novalidate hidden>
+    <h1>Sign in</h1>
+    <label>Email <input id="email" type="email"></label><br>
+    <label>Password <input id="password" type="password"></label><br>
+    <button>Sign in</button>
+  </form>
+
+  <section id="tasks" hidden>
+    <h1>My tasks</h1>
+    <form id="add" novalidate>
+      <label>New task <input id="task"></label>
+      <button>Add</button>
+    </form>
+    <ul id="list" aria-label="Tasks"></ul>
+    <button id="logout">Sign out</button>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
