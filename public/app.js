@@ -41,7 +41,7 @@ $('add').addEventListener('submit', (event) => {
   const title = $('task').value.trim();
   if (!title) return showMessage('Enter a task name.');
   tasks.push(title);
-  saveTasks(tasks);
+  // saveTasks(tasks);
   $('task').value = '';
   showMessage('');
   render();
